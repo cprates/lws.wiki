@@ -38,6 +38,14 @@
 
 ## Supported Queue Attributes
 
- - [x] VisibilityTimeout
- - [x] ReceiveMessageWaitTimeSeconds
- - [x] RedrivePolicy
+ - [ ] DelaySeconds
+ - [ ] MaximumMessageSize
+ - [ ] MessageRetentionPeriod
+ - [ ] Policy
+ - [ ] ReceiveMessageWaitTimeSeconds
+ - [ ] RedrivePolicy
+ - [ ] VisibilityTimeout
+ - [ ] KmsMasterKeyId
+ - [ ] KmsDataKeyReusePeriodSeconds
+ - [ ] FifoQueue
+ - [ ] ContentBasedDeduplication
