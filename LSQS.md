@@ -2,11 +2,25 @@
  - [ ] AddPermission
  - [ ] ChangeMessageVisibility
  - [ ] ChangeMessageVisibilityBatch
- - [ ] CreateQueue **************************
- - [ ] DeleteMessage ************************
+ - [x] CreateQueue
+   - [x] \(Required) QueueName
+   - Attributes
+     - [ ] DelaySeconds
+     - [ ] MaximumMessageSize
+     - [ ] MessageRetentionPeriod
+     - [ ] Policy
+     - [ ] ReceiveMessageWaitTimeSeconds
+     - [ ] RedrivePolicy
+     - [ ] VisibilityTimeout
+     - [ ] KmsMasterKeyId
+     - [ ] KmsDataKeyReusePeriodSeconds
+     - [ ] FifoQueue
+     - [ ] ContentBasedDeduplication
+ - [x] DeleteMessage
+ - - [x] \(Optional) QueueNamePrefix
  - [ ] DeleteMessageBatch
  - [x] DeleteQueue
-  - [x] QueueUrl
+ - - [x] \(Required) QueueUrl
  - [ ] GetQueueAttributes
  - [ ] GetQueueUrl
  - [ ] ListDeadLetterSourceQueues
