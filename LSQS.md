@@ -21,10 +21,12 @@
  - [x] DeleteQueue
  - - [x] \(Required) QueueUrl
  - [ ] GetQueueAttributes
- - [ ] GetQueueUrl
+ - [x] GetQueueUrl
+   - [x] \(Required) QueueName
+   - [ ] \(Optional) QueueOwnerAWSAccountId
  - [ ] ListDeadLetterSourceQueues
  - [ ] ListQueues
- - - [x] \(Optional) QueueNamePrefix
+   - [x] \(Optional) QueueNamePrefix
  - [ ] ListQueueTags
  - [ ] PurgeQueue
  - [ ] ReceiveMessage
