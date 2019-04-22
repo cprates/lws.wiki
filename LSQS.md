@@ -16,15 +16,15 @@
      - [ ] KmsDataKeyReusePeriodSeconds
      - [ ] FifoQueue
      - [ ] ContentBasedDeduplication
- - [x] DeleteMessage
- - - [x] \(Optional) QueueNamePrefix
+ - [ ] DeleteMessage
  - [ ] DeleteMessageBatch
  - [x] DeleteQueue
  - - [x] \(Required) QueueUrl
  - [ ] GetQueueAttributes
  - [ ] GetQueueUrl
  - [ ] ListDeadLetterSourceQueues
- - [ ] ListQueues **************
+ - [ ] ListQueues
+ - - [x] \(Optional) QueueNamePrefix
  - [ ] ListQueueTags
  - [ ] PurgeQueue
  - [ ] ReceiveMessage
