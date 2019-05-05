@@ -25,7 +25,7 @@
    - [x] \(Required) QueueName
    - [ ] \(Optional) QueueOwnerAWSAccountId
  - [ ] ListDeadLetterSourceQueues
- - [ ] ListQueues
+ - [x] ListQueues
    - [x] \(Optional) QueueNamePrefix
  - [ ] ListQueueTags
  - [ ] PurgeQueue
