@@ -51,7 +51,17 @@
  - [ ] RemovePermission
  - [ ] SendMessage
  - [ ] SendMessageBatch
- - [ ] SetQueueAttributes
+ - [x] SetQueueAttributes
+   - [x] DelaySeconds
+   - [x] MaximumMessageSize
+   - [x] MessageRetentionPeriod
+   - [ ] Policy
+   - [x] ReceiveMessageWaitTimeSeconds
+   - [x] RedrivePolicy
+   - [x] VisibilityTimeout
+   - [ ] KmsMasterKeyId
+   - [ ] KmsDataKeyReusePeriodSeconds
+   - [ ] ContentBasedDeduplication
  - [ ] TagQueue
  - [ ] UntagQueue
 
