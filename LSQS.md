@@ -20,7 +20,25 @@
  - [ ] DeleteMessageBatch
  - [x] DeleteQueue
  - - [x] \(Required) QueueUrl
- - [ ] GetQueueAttributes
+ - [x] GetQueueAttributes
+     - [x] All
+     - [ ] ApproximateNumberOfMessages
+     - [ ] ApproximateNumberOfMessagesDelayed
+     - [ ] ApproximateNumberOfMessagesNotVisible
+     - [x] CreatedTimestamp
+     - [x] DelaySeconds
+     - [x] LastModifiedTimestamp
+     - [x] MaximumMessageSize
+     - [x] MessageRetentionPeriod
+     - [ ] Policy
+     - [x] QueueArn
+     - [x] ReceiveMessageWaitTimeSeconds
+     - [x] RedrivePolicy
+     - [x] VisibilityTimeout
+     - [ ] KmsMasterKeyId
+     - [ ] KmsDataKeyReusePeriodSeconds
+     - [ ] FifoQueue
+     - [ ] ContentBasedDeduplication
  - [x] GetQueueUrl
    - [x] \(Required) QueueName
    - [ ] \(Optional) QueueOwnerAWSAccountId
