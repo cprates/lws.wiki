@@ -41,10 +41,10 @@
      - [ ] ContentBasedDeduplication
  - [x] GetQueueUrl
    - [x] \(Required) QueueName
-   - [ ] \(Optional) QueueOwnerAWSAccountId
+   - [ ] QueueOwnerAWSAccountId
  - [ ] ListDeadLetterSourceQueues
  - [x] ListQueues
-   - [x] \(Optional) QueueNamePrefix
+   - [x] QueueNamePrefix
  - [ ] ListQueueTags
  - [ ] PurgeQueue
  - [ ] ReceiveMessage
@@ -52,7 +52,7 @@
  - [x] SendMessage
    - [x] DelaySeconds
    - [ ] MessageAttribute
-   - [x] MessageBody
+   - [x] \(Required) MessageBody
    - [ ] MessageDeduplicationId
    - [ ] MessageGroupId
    - [x] \(Required) QueueUrl
