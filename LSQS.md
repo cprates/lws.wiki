@@ -49,7 +49,13 @@
  - [ ] PurgeQueue
  - [ ] ReceiveMessage
  - [ ] RemovePermission
- - [ ] SendMessage
+ - [x] SendMessage
+   - [x] DelaySeconds
+   - [ ] MessageAttribute
+   - [x] MessageBody
+   - [ ] MessageDeduplicationId
+   - [ ] MessageGroupId
+   - [x] \(Required) QueueUrl
  - [ ] SendMessageBatch
  - [x] SetQueueAttributes
    - [x] DelaySeconds
