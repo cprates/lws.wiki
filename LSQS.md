@@ -9,7 +9,7 @@
      - [x] MaximumMessageSize
      - [x] MessageRetentionPeriod
      - [ ] Policy
-     - [ ] ReceiveMessageWaitTimeSeconds
+     - [x] ReceiveMessageWaitTimeSeconds
      - [ ] RedrivePolicy
      - [x] VisibilityTimeout
      - [ ] KmsMasterKeyId
