@@ -5,13 +5,13 @@
  - [x] CreateQueue
    - [x] \(Required) QueueName
    - Attributes
-     - [ ] DelaySeconds
-     - [ ] MaximumMessageSize
-     - [ ] MessageRetentionPeriod
+     - [x] DelaySeconds
+     - [x] MaximumMessageSize
+     - [x] MessageRetentionPeriod
      - [ ] Policy
      - [ ] ReceiveMessageWaitTimeSeconds
      - [ ] RedrivePolicy
-     - [ ] VisibilityTimeout
+     - [x] VisibilityTimeout
      - [ ] KmsMasterKeyId
      - [ ] KmsDataKeyReusePeriodSeconds
      - [ ] FifoQueue
