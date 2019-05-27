@@ -47,7 +47,13 @@
    - [x] QueueNamePrefix
  - [ ] ListQueueTags
  - [ ] PurgeQueue
- - [ ] ReceiveMessage
+ - [x] ReceiveMessage
+   - [ ] Attributes
+   - [x] MaxNumberOfMessages
+   - [x] \(Required) QueueUrl
+   - [ ] ReceiveRequestAttemptId
+   - [x] VisibilityTimeout
+   - [x] WaitTimeSeconds
  - [ ] RemovePermission
  - [x] SendMessage
    - [x] DelaySeconds
