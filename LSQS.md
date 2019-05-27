@@ -84,3 +84,4 @@
  - [ ] Dead Letters
  - [ ] Queue Attributes
  - [ ] FIFO Queues
+ - [ ] Batch
