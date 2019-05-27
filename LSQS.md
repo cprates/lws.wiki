@@ -78,16 +78,9 @@
  - [ ] UntagQueue
 
 
-## Supported Queue Attributes
+## Supported Functionalities 
 
- - [ ] DelaySeconds
- - [ ] MaximumMessageSize
- - [ ] MessageRetentionPeriod
- - [ ] Policy
- - [ ] ReceiveMessageWaitTimeSeconds
- - [ ] RedrivePolicy
- - [ ] VisibilityTimeout
- - [ ] KmsMasterKeyId
- - [ ] KmsDataKeyReusePeriodSeconds
- - [ ] FifoQueue
- - [ ] ContentBasedDeduplication
+ - [x] Long Polling
+ - [ ] Dead Letters
+ - [ ] Queue Attributes
+ - [ ] FIFO Queues
