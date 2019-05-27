@@ -22,9 +22,9 @@
  - - [x] \(Required) QueueUrl
  - [x] GetQueueAttributes
      - [x] All
-     - [ ] ApproximateNumberOfMessages
-     - [ ] ApproximateNumberOfMessagesDelayed
-     - [ ] ApproximateNumberOfMessagesNotVisible
+     - [x] ApproximateNumberOfMessages
+     - [x] ApproximateNumberOfMessagesDelayed
+     - [x] ApproximateNumberOfMessagesNotVisible
      - [x] CreatedTimestamp
      - [x] DelaySeconds
      - [x] LastModifiedTimestamp
