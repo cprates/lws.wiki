@@ -16,7 +16,9 @@
      - [ ] KmsDataKeyReusePeriodSeconds
      - [ ] FifoQueue
      - [ ] ContentBasedDeduplication
- - [ ] DeleteMessage
+ - [x] DeleteMessage
+   - [x] \(Required) QueueUrl
+   - [x] \(Required) ReceiptHandle
  - [ ] DeleteMessageBatch
  - [x] DeleteQueue
  - - [x] \(Required) QueueUrl
