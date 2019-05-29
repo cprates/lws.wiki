@@ -48,7 +48,8 @@
  - [x] ListQueues
    - [x] QueueNamePrefix
  - [ ] ListQueueTags
- - [ ] PurgeQueue
+ - [x] PurgeQueue
+   - [x] \(Required) QueueUrl
  - [x] ReceiveMessage
    - [ ] Attributes
    - [x] MaxNumberOfMessages
