@@ -88,3 +88,4 @@
  - [ ] Queue Attributes
  - [ ] FIFO Queues
  - [ ] Batch
+ - [ ] Tags
