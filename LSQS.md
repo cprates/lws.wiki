@@ -84,7 +84,7 @@
 ## Supported Functionalities 
 
  - [x] Long Polling
- - [ ] Dead Letters
+ - [x] Dead Letters
  - [ ] Queue Attributes
  - [ ] FIFO Queues
  - [ ] Batch
