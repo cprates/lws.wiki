@@ -44,7 +44,8 @@
  - [x] GetQueueUrl
    - [x] \(Required) QueueName
    - [ ] QueueOwnerAWSAccountId
- - [ ] ListDeadLetterSourceQueues
+ - [x] ListDeadLetterSourceQueues
+   - [x] \(Required) QueueUrl
  - [x] ListQueues
    - [x] QueueNamePrefix
  - [ ] ListQueueTags
