@@ -86,7 +86,7 @@
 
  - [x] Long Polling
  - [x] Dead Letters
- - [ ] Queue Attributes
+ - [ ] Message Attributes
  - [ ] FIFO Queues
  - [ ] Batch
  - [ ] Tags
