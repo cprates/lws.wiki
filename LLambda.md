@@ -3,7 +3,7 @@
  - [ ] AddPermission
  - [ ] CreateAlias
  - [ ] CreateEventSourceMapping
- - [ ] CreateFunction
+ - [x] CreateFunction
    - [x] \(Required) Code
    - [ ] DeadLetterConfig
    - [ ] Description
