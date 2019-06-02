@@ -6,13 +6,13 @@
  - [x] CreateFunction
    - [x] \(Required) Code
    - [ ] DeadLetterConfig
-   - [ ] Description
+   - [x] Description
    - [x] Environment
    - [x] \(Required) FunctionName
    - [x] \(Required) Handler
    - [ ] KMSKeyArn
    - [ ] Layers
-   - [ ] MemorySize
+   - [x] MemorySize (has no effect)
    - [ ] Publish
    - [x] \(Required) Role
    - [x] \(Required) Runtime
