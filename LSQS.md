@@ -10,7 +10,7 @@
      - [x] MessageRetentionPeriod
      - [ ] Policy
      - [x] ReceiveMessageWaitTimeSeconds
-     - [ ] RedrivePolicy
+     - [x] RedrivePolicy
      - [x] VisibilityTimeout
      - [ ] KmsMasterKeyId
      - [ ] KmsDataKeyReusePeriodSeconds
