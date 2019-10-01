@@ -17,7 +17,7 @@
    - [x] \(Required) Role
    - [x] \(Required) Runtime
    - [ ] Tags
-   - [ ] Timeout
+   - [x] Timeout
    - [ ] TracingConfig
    - [ ] VpcConfig
  - [ ] DeleteAlias
