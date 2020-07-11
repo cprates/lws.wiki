@@ -34,7 +34,17 @@
  - [ ] GetLayerVersionByArn
  - [ ] GetLayerVersionPolicy
  - [ ] GetPolicy
- - [ ] Invoke
+ - [x] Invoke
+   - [ ] ClientContext
+   - [x] \(Required) FunctionName
+   - [-] InvocationType
+     - [x] RequestResponse
+     - [ ] Event
+     - [ ] DryRun
+   - [x] LogType
+     - [ ] Tail
+     - [x] None
+   - [ ] Qualifier
  - [ ] InvokeAsync
  - [ ] ListAliases
  - [ ] ListEventSourceMappings
