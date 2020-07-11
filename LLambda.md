@@ -23,6 +23,8 @@
  - [ ] DeleteAlias
  - [ ] DeleteEventSourceMapping
  - [ ] DeleteFunction
+   - [x] \(Required) FunctionName
+   - [ ] Qualifier
  - [ ] DeleteFunctionConcurrency
  - [ ] DeleteLayerVersion
  - [ ] GetAccountSettings
