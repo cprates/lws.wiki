@@ -37,7 +37,7 @@
  - [x] Invoke
    - [ ] ClientContext
    - [x] \(Required) FunctionName
-   - [-] InvocationType
+   - [x] InvocationType
      - [x] RequestResponse
      - [ ] Event
      - [ ] DryRun
